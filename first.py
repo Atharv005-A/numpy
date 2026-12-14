@@ -40,3 +40,21 @@ import numpy as np
 # print(a.size)#returns total number of elements
 # print(a.dtype)#return type of elements
 # print(a.itemsize)#retuns memory used by each item
+
+
+# b=list(range(1,99))
+# a=np.array(b)
+# print(b)
+
+
+# a=np.zeros((2,3))#used to create array filled wih zero
+# print(a)
+
+
+# b=np.ones((2,2))#used to create array with ones
+# print(b)
+
+# a=np.arange(1,21)#creates array with range values
+# print(a)
+
+
