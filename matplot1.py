@@ -32,7 +32,7 @@ plt.plot(
     subjects,
     sub_avg,
     color="black",
-    marker="*",
+    marker="^",
     linestyle="-",
     linewidth=2,
     markersize=8
