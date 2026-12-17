@@ -61,15 +61,30 @@ cat_revenue=df.groupby("Category")["Revenue"].sum()
 
 ### Scatter plot --- Qunatity VS Revenue
 
-plt.scatter(
-    df["Quantity"],
+# plt.scatter(
+#     df["Quantity"],
+#     df["Revenue"],
+#     color="purple",
+#     s=80
+# )
+
+# plt.title("Qunatity VS Revenue")
+# plt.xlabel("Quantity")
+# plt.ylabel("Revenue")
+# plt.grid(True)
+# plt.show()
+
+
+
+## line plot -- Revenue by order
+
+plt.plot(
+    df["OrderID"],
     df["Revenue"],
     color="purple",
-    s=80
+    marker="*"
 )
-
-plt.title("Qunatity VS Revenue")
-plt.xlabel("Quantity")
+plt.title("Revenue across orders")
+plt.xlabel("ORderID")
 plt.ylabel("Revenue")
-plt.grid(True)
 plt.show()
