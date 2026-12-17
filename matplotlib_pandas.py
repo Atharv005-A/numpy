@@ -29,12 +29,29 @@ cat_revenue=df.groupby("Category")["Revenue"].sum()
 
 
 ### Pie chart -category wise quantity sold
-cat_qty=df.groupby("Category")["Quantity"].sum()
-plt.pie(
-    cat_qty,
-    labels=cat_qty.index,
-    autopct="%1.11f%%",
-    startangle=90
+# cat_qty=df.groupby("Category")["Quantity"].sum()
+# plt.pie(
+#     cat_qty,
+#     labels=cat_qty.index,
+#     autopct="%1.11f%%",
+#     startangle=90
+# )
+# plt.title("Category wise quantity sold")
+# plt.show()
+
+
+
+
+### Histogram - product prize distribution
+
+plt.hist(
+    df["Price"],
+    bins=6,
+    color="orange",
+    edgecolor="green"
 )
-plt.title("Category wise quantity sold")
+
+plt.title("distribution of product prize")
+plt.xlabel("Product prize")
+plt.ylabel(" No of Prodcuts")
 plt.show()
