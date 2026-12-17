@@ -43,5 +43,14 @@ tips['tip']=tips['tip'].fillna(median_tip)
 tips['tip_percent']=(tips['tip']/tips['total_bill'])*100
 tips['tip_rank']=tips['tip_percent'].rank(ascending=False)
 
-print("\n Top 5 customers by tip percentage")
-print(tips[['total_bill','tip','tip_percent','tip_rank']].head())
+# print("\n Top 5 customers by tip percentage")
+# print(tips[['total_bill','tip','tip_percent','tip_rank']].head())
+
+
+plt.figure(figsize=(8,6))
+plt.scatter(tips['total_bill'],tips['tip'])
+plt.xlabel('total bill ($)')
+plt.ylabel('tip($)')
+plt.title('sctter plot total bill vs tip')
+plt.grid(True)
+plt.show()
