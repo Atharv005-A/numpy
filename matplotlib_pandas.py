@@ -12,17 +12,29 @@ df["Revenue"]=df["Quantity"]*df["Price"]
 # print(df)
 
 cat_revenue=df.groupby("Category")["Revenue"].sum()
-print(cat_revenue)
+# print(cat_revenue)
 
 #visulization
-cat_revenue.plot(
-    kind="bar",
-    color="skyblue",
-    edgecolor="black"
-)
-plt.title("Category wise revenue")
-plt.xlabel("Category")
-plt.ylabel("Revenue")
-plt.xticks(rotation=45)
-plt.show()
+# cat_revenue.plot(
+#     kind="bar",
+#     color="skyblue",
+#     edgecolor="black"
+# )
+# plt.title("Category wise revenue")
+# plt.xlabel("Category")
+# plt.ylabel("Revenue")
+# plt.xticks(rotation=45)
+# plt.show()
 
+
+
+### Pie chart -category wise quantity sold
+cat_qty=df.groupby("Category")["Quantity"].sum()
+plt.pie(
+    cat_qty,
+    labels=cat_qty.index,
+    autopct="%1.11f%%",
+    startangle=90
+)
+plt.title("Category wise quantity sold")
+plt.show()
