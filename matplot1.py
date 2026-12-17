@@ -110,15 +110,31 @@ std_avg=marks.mean(axis=1)
 
 
 ##sctter plot
-plt.scatter(
-    sub_avg,
-    sub_avg[:4],
-    color="orange",
-    s=100
-)
+# plt.scatter(
+#     sub_avg,
+#     sub_avg[:4],
+#     color="orange",
+#     s=100
+# )
 
-plt.title("sctter plot demo")
-plt.xlabel("subjects avg")
-plt.ylabel("student avg")
+# plt.title("sctter plot demo")
+# plt.xlabel("subjects avg")
+# plt.ylabel("student avg")
+# plt.grid(True)
+# plt.show()
+
+
+
+#sctter 2
+study_hrs=np.array([1,2,3,4,5,6,7])
+stud_marks=np.array([40,78,56,85,60,96,74])
+plt.scatter(
+    study_hrs,
+    stud_marks,
+    color="green"
+)
+plt.title("study hrs vs marks")
+plt.xlabel("study hrs")
+plt.ylabel("marks")
 plt.grid(True)
 plt.show()
