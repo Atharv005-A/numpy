@@ -36,5 +36,12 @@ misssing_tip=tips['tip'].isna().sum()
 median_tip=tips['tip'].median()
 tips['tip']=tips['tip'].fillna(median_tip)
 
-print("\n median tip : ",median_tip)
-print("missing tip values after filling ",tips['tip'].isna().sum())
+# print("\n median tip : ",median_tip)
+# print("missing tip values after filling ",tips['tip'].isna().sum())
+
+#4 rank customer by tip percentage
+tips['tip_percent']=(tips['tip']/tips['total_bill'])*100
+tips['tip_rank']=tips['tip_percent'].rank(ascending=False)
+
+print("\n Top 5 customers by tip percentage")
+print(tips[['total_bill','tip','tip_percent','tip_rank']].head())
