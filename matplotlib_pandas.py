@@ -44,14 +44,32 @@ cat_revenue=df.groupby("Category")["Revenue"].sum()
 
 ### Histogram - product prize distribution
 
-plt.hist(
-    df["Price"],
-    bins=6,
-    color="orange",
-    edgecolor="green"
+# plt.hist(
+#     df["Price"],
+#     bins=6,
+#     color="purple",
+#     edgecolor="green"
+# )
+
+# plt.title("distribution of product prize")
+# plt.xlabel("Product prize")
+# plt.ylabel(" No of Prodcuts")
+# plt.show()
+
+
+
+
+### Scatter plot --- Qunatity VS Revenue
+
+plt.scatter(
+    df["Quantity"],
+    df["Revenue"],
+    color="purple",
+    s=80
 )
 
-plt.title("distribution of product prize")
-plt.xlabel("Product prize")
-plt.ylabel(" No of Prodcuts")
+plt.title("Qunatity VS Revenue")
+plt.xlabel("Quantity")
+plt.ylabel("Revenue")
+plt.grid(True)
 plt.show()
