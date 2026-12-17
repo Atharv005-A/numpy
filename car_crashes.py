@@ -1,3 +1,5 @@
+# Case Study 2: Problem Statement Using the car_crashes dataset: 1. Create a NumPy array of total crashes from the dataset. (2 M) 2. Create a Series for alcohol-related crashes (alcohol). (5 M) 3. Check for missing values and fill missing entries in not_distracted using the column mean. (5 M) 4. Select all rows where speeding rate is greater than median. (5 M) 5. Plot a scatter plot of alcohol vs speeding. (8 M)   
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -29,6 +31,8 @@ above_median_speeding = car_crashes[car_crashes["speeding"] > speeding_median]
 print("Rows with speeding above the median:")
 print(above_median_speeding)
 
+
+#5. Plot a scatter plot of alcohol vs speeding. (8 M)
 plt.scatter(car_crashes["alcohol"], car_crashes["speeding"])
 plt.xlabel("Alcohol-related crashes")
 plt.ylabel("Speeding-related crashes")
