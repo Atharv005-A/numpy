@@ -67,42 +67,58 @@ std_avg=marks.mean(axis=1)
 
 #multiple line plot
 
-plt.plot(subjects,
-         marks[0],
-         marker="o",
-         label="Charu")
+# plt.plot(subjects,
+#          marks[0],
+#          marker="o",
+#          label="Charu")
 
 
-plt.plot(subjects,
-         marks[1],
-         marker="s",
-         label="Bharat")
+# plt.plot(subjects,
+#          marks[1],
+#          marker="s",
+#          label="Bharat")
 
 
-plt.plot(subjects,
-         marks[2],
-         marker="^",
-         label="Swara")
+# plt.plot(subjects,
+#          marks[2],
+#          marker="^",
+#          label="Swara")
 
 
-plt.plot(subjects,
-         marks[3],
-         marker="d",
-         label="Ashish")
+# plt.plot(subjects,
+#          marks[3],
+#          marker="d",
+#          label="Ashish")
 
 
-plt.plot(subjects,
-         marks[4],
-         marker="*",
-         label="Rohan")
+# plt.plot(subjects,
+#          marks[4],
+#          marker="*",
+#          label="Rohan")
 
 
-plt.title("subject wise students performance")
-plt.xlabel("subjects")
-plt.ylabel("marks")
+# plt.title("subject wise students performance")
+# plt.xlabel("subjects")
+# plt.ylabel("marks")
 
-plt.legend()
+# plt.legend()
+# plt.grid(True)
+
+# plt.ylim(0,100)
+# plt.show()
+
+
+
+##sctter plot
+plt.scatter(
+    sub_avg,
+    sub_avg[:4],
+    color="orange",
+    s=100
+)
+
+plt.title("sctter plot demo")
+plt.xlabel("subjects avg")
+plt.ylabel("student avg")
 plt.grid(True)
-
-plt.ylim(0,100)
 plt.show()
